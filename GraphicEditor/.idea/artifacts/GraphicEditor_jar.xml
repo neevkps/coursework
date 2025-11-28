@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="GraphicEditor:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/GraphicEditor_jar</output-path>
+    <root id="archive" name="GraphicEditor.jar">
+      <element id="module-output" name="GraphicEditor" />
+    </root>
+  </artifact>
+</component>
